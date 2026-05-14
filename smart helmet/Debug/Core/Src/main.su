@@ -1,0 +1,11 @@
+../Core/Src/main.c:110:6:UART_Send	16	static
+../Core/Src/main.c:122:6:MPU6050_Init	32	static
+../Core/Src/main.c:159:6:MPU6050_Read_Accel	48	static
+../Core/Src/main.c:188:6:HCSR04_Trigger	16	static
+../Core/Src/main.c:214:6:HAL_TIM_IC_CaptureCallback	16	static
+../Core/Src/main.c:263:5:main	40	static
+../Core/Src/main.c:424:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:477:13:MX_USART2_UART_Init	16	static
+../Core/Src/main.c:498:13:MX_I2C1_Init	16	static
+../Core/Src/main.c:520:13:MX_TIM2_Init	32	static
+../Core/Src/main.c:549:6:SystemClock_Config	4	static
